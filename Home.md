@@ -48,8 +48,8 @@ def read():
 if __name__ == "__main__":
     read()
 ```
-As the voltage was increased, the INFO log output, shows the gain starting at 40mV, then increasing to 80mV, 160mV, 320mV and finally exceeding the maximum range of the device:
-```
+As the voltage was increased, the INFO log output, shows the gain starting at 40mV, then increasing to 80mV, 160mV, 320mV and finally exceeding the maximum range of the device. When the voltage is then reduce, valid readings are once again obtained.
+>
 2017-03-04 19:40:36,512 - INFO - INA219 gain set to 0.04V
 2017-03-04 19:40:36,515 - INFO - INA219 calibrate called with: bus max volts: 32V, max shunt volts: 0.04V
 2017-03-04 19:40:36,518 - INFO - INA219 max possible current: 0.400A
@@ -144,4 +144,3 @@ Current out of range (overflow), for gain 0.32V, device limit reached
 7.52V, 2.697A, 20.285W, 269.750mV
 7.47V, 2.690A, 20.100W, 269.010mV
 7.47V, 2.690A, 20.105W, 269.120mV
-```
