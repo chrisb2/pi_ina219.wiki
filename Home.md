@@ -1,7 +1,7 @@
 Welcome to the pi_ina219 wiki!
 
 # Compatibility
-* LoPy4 - tested by a user.
+* LoPy4 - tested by a user, probably will be compatible with all Pycom modules, including WiPy.
 
 # Continuous Integration
 
