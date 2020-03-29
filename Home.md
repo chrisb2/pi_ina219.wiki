@@ -1,6 +1,10 @@
 Welcome to the pi_ina219 wiki!
 
 # Compatibility
+* Raspberry Pi 2
+* Raspberry Pi 3
+* Raspberry Pi 4
+* Raspberry Pi Zero
 * LoPy4 - tested by a user, probably will be compatible with all Pycom modules, including WiPy.
 * Beagle Bone Black - tested by a user.
 
