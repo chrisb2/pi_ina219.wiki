@@ -1,5 +1,16 @@
 Welcome to the pi_ina219 wiki!
 
+# Trouble Shooting
+
+On Raspbian Jessie this error can occur when installing:
+```
+setuptools_scm.version.SetuptoolsOutdatedWarning: your setuptools is too old (<12)
+```
+This can be fixed with:
+```
+sudo pip install -U pip
+```
+
 # Compatibility
 * Raspberry Pi 2
 * Raspberry Pi 3
