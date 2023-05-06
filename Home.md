@@ -21,7 +21,7 @@ sudo pip install -U pip
 
 # Continuous Integration
 
-See Travis CI: [https://travis-ci.org/chrisb2/pi_ina219](https://travis-ci.org/chrisb2/pi_ina219)
+See Github Actions: [https://github.com/chrisb2/pi_ina219/actions](https://github.com/chrisb2/pi_ina219/actions)
 
 # Code Coverage Report
 
